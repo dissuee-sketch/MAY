@@ -36,7 +36,8 @@ sarcalf-hd-adl/
 ├── 05_literature/key-references.md← 關鍵文獻與研究缺口
 │   ├── sarcopenia-tools-comparison.md ← ⭐ 肌少症篩檢／檢測工具信效度比較＋病房建議組合
 │   ├── sarcopenia-tools.bib       ← 上表文獻 BibTeX（可匯入 Zotero）
-│   └── advisor-brief-sarcalf-hgs-tug.md ← ⭐ 給指導老師的說帖（v0.2：透析 vs 非透析）
+│   ├── advisor-brief-sarcalf-hgs-tug.md ← ⭐ 給指導老師的說帖（v0.2：透析 vs 非透析）
+│   └── hd-sarcopenia-risk-factors.md ← ⭐ 透析病人肌少症相關因素（證據分級＋放進分析的方法）
 └── 09_qa/checklist.md             ← 進度檢核表
 ```
 
