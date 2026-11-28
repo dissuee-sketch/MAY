@@ -1,5 +1,7 @@
 # 關鍵文獻（2026-11-03 PubMed 檢索）
 
+> **v0.2 註記（2026-11-28）**：研究主要結果已由住院相關失能改為肌少症（透析 vs 非透析）。下方「住院相關失能」段落保留作背景參考；新增的盛行率文獻（Stockings 2025、Shu 2022、Wathanavasin 2022、Duarte 2024、Ishida 2020、Weng 2025）見計畫書參考文獻與 `sarcopenia-tools.bib`。
+
 檢索式：`SARC-CalF AND (hemodialysis OR dialysis OR "kidney failure" OR "chronic kidney disease")` → **共 10 筆，沒有任何一篇探討住院期間功能下降**（研究缺口）。
 
 | # | 文獻 | 重點 | 寫在計畫書哪裡 |
