@@ -33,7 +33,7 @@ sarcalf-hd-adl/
 ├── 04_analysis/analysis-plan.md   ← ⭐ 統計分析逐步教學（SPSS 怎麼點、結果怎麼看）
 ├── 05_literature/key-references.md← 關鍵文獻與研究缺口
 │   ├── sarcopenia-tools-comparison.md ← ⭐ 肌少症篩檢／檢測工具信效度比較＋病房建議組合
-│   └── sarcopenia-tools.bib       ← 上表文獻 BibTeX（可匯入 Zotero）
+│   ├── sarcopenia-tools.bib       ← 上表文獻 BibTeX（可匯入 Zotero）
 └── 09_qa/checklist.md             ← 進度檢核表
 ```
 
