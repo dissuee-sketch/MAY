@@ -1,9 +1,11 @@
-# 研究計畫書（草稿 v0.1）
+# 研究計畫書（草稿 v0.2）
 
-**中文題目**：高齡血液透析病人入院時 SARC-CalF 肌少症篩檢與住院期間日常生活功能下降之相關性：前瞻性世代研究
+**中文題目**：高齡急診入院病人中血液透析與肌少症之相關性：比較性橫斷面研究
 
-**英文題目**：Association Between SARC-CalF Sarcopenia Screening at Admission and Hospital-Associated Functional Decline in Older Patients on Maintenance Hemodialysis: A Prospective Cohort Study
+**英文題目**：Association Between Maintenance Hemodialysis and Sarcopenia in Older Adults Admitted Through the Emergency Department: A Comparative Cross-Sectional Study
 
+> **v0.2 變更（2026-11-28）**：主要結果由「住院相關失能（巴氏量表下降）」改為「肌少症（AWGS 2019）」，因 ADL 下降受太多住院因素影響，難以看出與血液透析的關聯。設計由單組前瞻性世代研究改為「透析組 vs 非透析組」比較性橫斷面研究。SARC-CalF 由主要自變項改為次要目的（篩檢準確度）。v0.1 內容保留在 git 歷史紀錄與 `SARC-CalF研究計畫書_v0.1.docx`。
+>
 > 這份草稿依照一般 IRB 計畫書的章節順序撰寫，送審前需依台中榮總 IRB 最新版表單調整格式。
 
 ---
@@ -11,95 +13,116 @@
 ## 1. 研究背景
 
 1. **高齡透析人口多**：台灣透析盛行率居全球前段，且透析病人以 65 歲以上為主。〔待補引用：台灣腎病年報〕
-2. **肌少症在透析病人很常見**：以 SARC-CalF 篩檢，血液透析病人具肌少症風險的比例為 40%–53%（Borges et al., 2024; Duarte et al., 2022; Noor et al., 2026）。SARC-CalF 陽性者死亡風險約為陰性者的 2 倍（HR = 1.96, 95% CI [1.01, 3.79]; Borges et al., 2024）。
-3. **SARC-CalF 優於 SARC-F**：SARC-F 加上小腿圍後，偵測透析病人肌力不足的敏感度由 30% 提升至 70%（Duarte et al., 2022）；在腹膜透析病人（Lin et al., 2022）與高齡住院病人（Tu et al., 2024）也有相同結果。小腿圍本身對透析病人肌少症亦有很高的辨別力（Kakita et al., 2022）。
-4. **住院相關失能（Hospital-Associated Disability, HAD）**：指高齡病人急性住院後，日常生活活動（ADL）獨立性下降。統合分析顯示，65 歲以上急性住院病人 HAD 盛行率為 30%（95% CI [24%, 33%]; Loyd et al., 2020），另一篇系統性回顧的發生率為 37%（95% CI [30%, 43%]; Giacomino et al., 2023）。
+2. **肌少症在透析病人很常見，且與死亡相關**：統合分析顯示血液透析病人肌少症盛行率約 30.1%（95% CI 25.6–39.9%; Stockings et al., 2025）；透析病人整體約 25.6–28.5%，肌少症者死亡風險較高（adjusted OR 1.83; Shu et al., 2022; Wathanavasin et al., 2022）。慢性腎臟病中，**嚴重**肌少症在透析病人為 26.2%，非透析 CKD 只有 3.0%（Duarte et al., 2024）。
+3. **住院長者本身肌少症比例就高**：日本 1,689 位住院長者（平均 77 歲）依 AWGS 2019 診斷，SARC-F 陰性者仍有 40.9–45.2% 有肌少症，陽性者達 65.4–78.9%（Ishida et al., 2020）；亞洲社區長者則為 16.5%（Weng et al., 2025）。
+4. **透析可能額外加重肌肉流失的機轉**：慢性發炎、代謝性酸中毒、透析過程流失胺基酸、活動量低、飲食限制（Stockings et al., 2025 整理的危險因子包括年齡、性別、糖尿病、發炎指標、營養指標與透析年資）。
 
 ### 研究缺口
 
-截至 2026 年 11 月，PubMed 收錄的 SARC-CalF 透析相關研究共 10 篇，其中以血液透析病人為對象者皆存在以下限制：
+1. **現有透析肌少症研究幾乎都在門診或透析中心**，對象是病情穩定的維持性透析病人（Shu et al., 2022; Stockings et al., 2025）。
+2. **缺少同一場域的非透析對照組**：統合分析的透析盛行率（約 30%）甚至低於住院長者（約 50%；Ishida et al., 2020），但兩者測量場域、年齡、疾病嚴重度都不同，**無法直接比較**。目前不知道「在同樣急性住院的長者中，有透析的人是否更容易有肌少症」。
+3. **AWGS 2019 的醫院篩檢工具（SARC-CalF）在住院透析長者尚未驗證**。
 
-1. **收案場域皆為門診或透析中心**：現有研究對象為病情穩定的維持性透析病人（Borges et al., 2024; Duarte et al., 2022; Kakita et al., 2022; Noor et al., 2026），**沒有研究在急性住院期間收案**。
-2. **結果指標未涵蓋住院期間功能變化**：現有研究探討的是肌少症診斷準確度（Duarte et al., 2022; Kakita et al., 2022）、盛行率與營養狀態（Noor et al., 2026）或長期死亡（Borges et al., 2024）。正在進行的 SARC-HD 世代研究雖然追蹤住院事件，但只把「是否住院」當作結果，未評估住院期間的 ADL 變化（Duarte et al., 2023）。
-3. **住院族群研究未聚焦透析病人**：唯一在住院病人中驗證 SARC-CalF 的研究，對象是一般高齡住院病人，結果指標是肌少症診斷與存活，而非功能下降（Tu et al., 2024）。
-
-綜上，**目前尚無研究探討高齡血液透析病人入院時的 SARC-CalF 篩檢結果能否預測住院相關失能**。SARC-CalF 只需問卷與一條皮尺，護理人員在入院評估時約 3 分鐘即可完成。若證實具預測力，可及早辨識高風險病人；而住院期間的運動介入已證實能改善出院時的功能獨立性（SMD = 0.64, 95% CI [0.19, 1.08]; Valenzuela et al., 2020）。
+綜上，本研究在同一個急診後送病房、同一段時間、用同一套 AWGS 2019 標準，比較透析與非透析長者的肌少症比例，校正年齡、共病等干擾因素後，回答「血液透析是否與肌少症獨立相關」。
 
 ## 2. 研究目的
 
-1. 描述高齡血液透析住院病人入院時的 SARC-CalF 陽性率，以及住院相關失能（HAD）的發生率。
-2. 探討入院時 SARC-CalF 陽性與 HAD 的相關性（控制干擾因子後）。
-3. 評估 SARC-CalF 預測 HAD 的準確度（ROC 曲線下面積 AUC、敏感度、特異度），並與 SARC-F 單獨使用、小腿圍單獨使用比較。
+1. **主要目的**：比較急診入院的高齡血液透析病人與非透析病人，依 AWGS 2019 診斷之肌少症盛行率，並以多變項分析探討血液透析與肌少症的獨立相關性。
+2. 次要目的：
+   1. 比較兩組肌少症各組成（握力低、肌肉量低、體能表現低）與嚴重肌少症的比例。
+   2. 在透析組中，探討透析年資、透析充分度（Kt/V）、白蛋白、磷、糖尿病與肌少症的相關性。
+   3. 評估 SARC-CalF 在兩組篩檢肌少症的準確度（AUC、敏感度、特異度），並與 SARC-F、小腿圍比較。
 
 ## 3. 研究假設
 
-- H1：入院時 SARC-CalF 陽性（≥11 分）者，發生 HAD 的風險高於陰性者。
-- H2：控制年齡、共病、白蛋白、住院天數、譫妄等因素後，SARC-CalF 陽性仍是 HAD 的獨立危險因子。
+- H1：血液透析組的肌少症盛行率高於非透析組。
+- H2：校正年齡、性別、糖尿病、共病（不含腎臟項目）、BMI 與入院診斷後，血液透析仍與肌少症獨立相關（aOR > 1）。
 
 ## 4. 研究設計
 
-**前瞻性世代研究（prospective cohort study）**，單一醫學中心。依照 STROBE 指引撰寫與報告。
+**比較性橫斷面研究（comparative cross-sectional study）**，單一醫學中心，同期連續收案。依照 STROBE 指引（橫斷面研究版）撰寫與報告。
 
 ### 研究架構
 
 ![圖 1　研究架構](research-framework.png)
 
-*圖 1　研究架構。★ 為納入多變項邏輯斯迴歸模型之變項。原始檔：`research-framework.html`（可用瀏覽器開啟修改）。*
+*圖 1　研究架構。原始檔：`research-framework.html`（可用瀏覽器開啟修改）。*
 
-> 白話：入院時先篩檢、分成「有風險」和「沒風險」兩組，**等到出院時**再看哪一組的功能下降較多。先有篩檢、後有結果，比回頭翻病歷的回溯性研究更有說服力。
+> 白話：同一個病房、同一段時間，收「有洗腎」和「沒洗腎」的長者，用同一套標準量肌少症，看哪一組比較多。再用統計把年齡、共病等差異扣掉，看洗腎本身還有沒有關係。
+>
+> **注意**：橫斷面研究是在同一個時間點測量，只能說「有相關」，**不能說「是透析造成的」**。
 
 ## 5. 研究對象
 
 **場域**：台中榮總急診後送病房（可視收案速度擴及腎臟科病房）
 
-### 納入條件
+### 共同納入條件
 1. 年齡 ≥65 歲
-2. 規律血液透析 ≥3 個月（維持性血液透析）
-3. 經急診入院，預期住院 ≥48 小時
-4. 本人或法定代理人同意參與並簽署同意書
+2. 經急診入院，預期住院 ≥72 小時
+3. 本人或法定代理人同意參與並簽署同意書
+
+### 分組
+| 組別 | 條件 |
+|---|---|
+| **透析組** | 規律血液透析 ≥3 個月（維持性血液透析） |
+| **非透析組** | 未接受任何透析；**eGFR ≥30 mL/min/1.73m²**（排除第 4–5 期 CKD，讓兩組對比更清楚） |
+
+非透析組以**頻率配對（frequency matching）**收案：依透析組的年齡層（65–74、75–84、≥85 歲）與性別分布，每收 1 位透析病人，於同週內收 2 位同年齡層、同性別的非透析病人（1:2）。
 
 ### 排除條件
-1. 入院前 2 週已完全臥床依賴（入院前 Barthel = 0，已無再下降的空間）
-2. 雙下肢截肢，或雙側小腿有傷口、石膏等無法測量小腿圍
-3. 入院 48 小時內轉加護病房、死亡或出院
-4. 安寧緩和照護、預期存活 <2 週
-5. 本人無法回答，且沒有可靠的主要照顧者能提供入院前資訊
+1. 腹膜透析、急性腎損傷暫時透析
+2. 裝有心律調節器或植入式去顫器（BIA 禁忌）
+3. 雙手無法執行握力測試（如雙側骨折、偏癱、雙側瘻管）
+4. 雙下肢截肢，或雙側小腿有傷口、石膏等無法測量小腿圍
+5. 入院 72 小時內轉加護病房、死亡或出院
+6. 安寧緩和照護、預期存活 <2 週
+7. 本人無法回答，且沒有可靠的主要照顧者能提供入院前資訊
 
 ## 6. 變項與測量工具
 
-### 6.1 自變項：SARC-CalF（入院 48 小時內完成）
+### 6.1 自變項：血液透析（有／無）
+
+### 6.2 依變項：肌少症（AWGS 2019 醫院版）
+
+測量時間：入院後 **48–72 小時內**、病情穩定時；透析組於**透析後隔天或非透析日**測量。
+
+| 組成 | 工具 | AWGS 2019 切點 |
+|---|---|---|
+| 肌力 | 握力（電子握力器，非瘻管側，量 3 次取最大值） | 男 <28 kg、女 <18 kg |
+| 肌肉量 | 多頻生物電阻（BIA），四肢骨骼肌量指數（ASMI） | 男 <7.0、女 <5.7 kg/m² |
+| 體能表現 | 五次起立測試（無法完成者記為「體能低」）；能行走者加做 6 公尺步速 | 起立 ≥12 秒；步速 <1.0 m/s |
+
+| 判定 | 定義 |
+|---|---|
+| **肌少症（主要結果）** | 肌肉量低 ＋（握力低 **或** 體能表現低） |
+| 嚴重肌少症 | 肌肉量低 ＋ 握力低 ＋ 體能表現低 |
+| 非肌少症 | 其他 |
+
+細節見 `02_tools/SARC-CalF-SOP.md`（已擴充為肌少症測量 SOP）。
+
+### 6.3 篩檢工具（次要目的 3）：SARC-CalF
 
 | 組成 | 內容 | 計分 |
 |---|---|---|
 | SARC-F 5 題 | 肌力、行走輔助、從椅子站起、爬樓梯、跌倒 | 每題 0–2 分，共 0–10 分 |
-| 小腿圍（CalF） | 男性 <34 cm、女性 <33 cm（AWGS 2019 切點） | 低於切點 +10 分，否則 0 分 |
-| **SARC-CalF 總分** | 0–20 分 | **≥11 分 = 陽性（肌少症風險）** |
+| 小腿圍 | 男 <34 cm、女 <33 cm | 低於切點 +10 分 |
+| **SARC-CalF 總分** | 0–20 分 | **≥11 分 = 陽性** |
 
-- SARC-F 問的是**入院前 2 週**的狀況，避免急性病把結果拉低。
-- 小腿圍的測量細節見 `02_tools/SARC-CalF-SOP.md`（透析病人要避開水腫，並記錄測量時機）。
+- SARC-F 問的是**入院前 2 週**的狀況。
+- 施測者在做 SARC-CalF 時**不知道**當天 BIA 與握力結果（先問卷、後測量），避免判讀偏差。
 
-### 6.2 依變項：住院相關失能（HAD）
+### 6.4 干擾因素（共變項）
 
-- **工具**：巴氏量表（Barthel Index, BI），0–100 分。
-- **三個時間點**：
-  - T0：入院前 2 週（詢問本人或主要照顧者）
-  - T1：入院 48 小時內
-  - T2：出院前 24 小時內
-- **HAD 定義（主要結果）**：**出院時 BI 比入院前 2 週下降 ≥5 分**（至少喪失一項 ADL 能力）。
-- 次要結果：
-  - 入院到出院（T1→T2）的 BI 變化
-  - 住院天數
-  - 住院中跌倒
-  - 出院去向（回家或轉機構）
-  - 30 天再入院
-  - 住院死亡
-
-### 6.3 控制變項（干擾因子）
-
-- 人口學：年齡、性別、BMI、居住狀況
-- 疾病：透析年資、Charlson 共病指數、糖尿病、入院診斷分類（感染、心血管、血管通路問題、其他）
-- 檢驗：白蛋白、血紅素、CRP
-- 住院過程：譫妄（CAM 評估）、約束使用、臥床天數、是否照會復健
+| 類別 | 變項 | 放入主模型？ |
+|---|---|---|
+| 人口學 | 年齡、性別 | ✅（配對變項仍需校正） |
+| 共病 | 糖尿病；**Charlson 共病指數（扣除腎臟病項目）** | ✅ CCI 若含腎臟項目，透析組會自動多 2 分，與自變項重疊 |
+| 體型 | BMI（透析組用乾體重） | ✅ |
+| 急性疾病 | 入院診斷（感染 vs 非感染）、CRP | ✅ 入院診斷；CRP 放次要模型 |
+| 營養 | 白蛋白 | ❌ 主模型不放：白蛋白低可能是「透析 → 營養不良 → 肌少症」的中間路徑（中介變項），放入會低估透析的效果；放在次要模型 |
+| 功能 | 入院前巴氏量表、居住狀況 | 描述用；入院前巴氏量表放敏感度分析 |
+| 測量 | 水腫分級、距上次透析時數 | 描述與敏感度分析 |
+| 透析組專屬 | 透析年資、Kt/V、磷、血管通路種類 | 次要目的 2 |
 
 ## 7. 樣本數估算
 
@@ -107,48 +130,52 @@
 
 | 參數 | 設定值 | 依據 |
 |---|---|---|
-| 整體 HAD 發生率 | 約 35% | 文獻為 30%（Loyd et al., 2020）至 37%（Giacomino et al., 2023），取中間值 |
-| SARC-CalF 陽性比例 | 約 50%（兩組約 1:1） | 血液透析病人為 40%–53%（Borges et al., 2024; Duarte et al., 2022; Noor et al., 2026） |
-| 陽性組／陰性組 HAD 發生率 | 45% vs. 25%（RR = 1.8） | **研究者假設**的臨床上有意義差異；在陽性比例 50% 下，加權整體發生率 = 35%，與文獻一致 |
+| 非透析住院長者肌少症盛行率 | 50% | 住院長者依 AWGS 2019：SARC-F 陰性者 40.9–45.2%、陽性者 65.4–78.9%，依其陽性率 37.7% 加權約 54%，保守取 50%（Ishida et al., 2020） |
+| 透析住院長者肌少症盛行率 | 65% | **研究者假設**（OR ≈ 1.86）。尚無研究報告住院透析長者的 AWGS 2019 盛行率，這正是研究缺口；門診透析病人為 30%（Stockings et al., 2025），住院與高齡會再拉高 |
+| 分組比例 | 透析：非透析 = 1:2 | 透析病人來源有限，非透析病人多，1:2 可減少透析組需要的人數 |
 | α／檢定力 | 0.05（雙尾）／80% | 慣例 |
 
-**計算結果**
-- 工具：G*Power 3.1，z tests → Proportions: Difference between two independent proportions（雙尾），設定步驟見 `04_analysis/gpower-sample-size.md`
-- 結果：每組 **89 人**，合計 178 人
-- 加上 10% 流失（提早出院、撤回同意）：178 ÷ 0.9 = 198 → **預計收案 200 人**
+**計算步驟**
+1. 兩個獨立比例比較（z 檢定，1:2）：透析組 128 人、非透析組 256 人（設定步驟見 `04_analysis/gpower-sample-size.md`）。
+2. 多變項校正會讓估計變得不精準，乘上變異膨脹因子 1.25（假設透析與其他共變項的 R² = 0.2）：160 + 320。
+3. 加上 10% 無法完成測量或資料不全：**透析組 178 → 收 180 人；非透析組 356 → 收 360 人；合計 540 人**。
 
 **檢核**
-- 事件數：可分析人數約 180 人 × 35% ≈ **63 個 HAD 事件**。依「每個參數至少 10 個事件」原則，多變項模型最多放入 **6 個參數**（見第 9 節）。
-- 期中檢查：收案達 100 人時檢查 SARC-CalF 陽性比例。若 ≥60%（兩組人數不平衡），依重新計算結果將收案數提高至 **210 人**。
+- 事件數：540 × 約 55% ≈ 297 個肌少症個案，主模型 7 個參數，每參數 >40 個事件，非常充足。
+- 透析組次要分析（目的 2）：180 × 65% ≈ 117 個事件，最多可放 11 個參數。
+- **期中檢查**：收滿 50% 時，**不分組**計算整體肌少症比例（不看兩組差異，避免偷看結果）。若整體比例與假設差距大，依實際值重新估算樣本數，並記錄在本計畫書的變更紀錄。
 
-> 白話：先根據文獻猜「大概多少人會功能下降」，再算要收多少人才看得出兩組的差別。陽性組與陰性組的差距（45% vs. 25%）沒有文獻直接報告過，因為還沒有人做過這個題目，這正是研究缺口。所以這個差距寫成「研究者假設」，誠實標明，審查委員比較能接受。
-
-> 白話：先猜兩組各有多少人會功能下降，再算要收多少人才看得出兩組的差別。差距越小，要收的人越多。
+> 白話：先根據文獻猜「沒洗腎的住院長者大概一半有肌少症」，再假設洗腎的人多 15 個百分點，算出要收多少人才看得出差別。差距越小，要收的人越多：如果實際只差 10 個百分點，人數要再加一倍以上。所以收到一半時要回頭檢查。
+>
+> **可行性提醒**：每月要有約 15 位符合條件的透析長者入院，才能在 12 個月內收滿 180 人。請先查病房過去一年的透析長者入院數。
 
 ## 8. 研究流程
 
 ```
-急診收入後送病房的透析長者
-        │ 篩選納入／排除條件
-        ▼
-說明研究、簽同意書
-        │
-        ▼
-【T0＋T1，入院 48 小時內】
-  - 基本資料、病歷資料
-  - SARC-F 問卷（問入院前 2 週）
-  - 小腿圍（依 SOP，量 2 次取平均）
-  - Barthel：入院前 2 週（T0）＋目前（T1）
-        │
-        ▼
-【住院期間】每日記錄：譫妄、約束、臥床、跌倒、復健照會
-        │
-        ▼
-【T2，出院前 24 小時】Barthel、出院去向
-        │
-        ▼
-【出院後 30 天】查病歷：是否再入院、死亡
+急診收入後送病房的 ≥65 歲長者
+        │ 篩選：有無規律血液透析
+        ├──────────────┐
+        ▼              ▼
+     透析組          非透析組（同週、同年齡層、同性別，1:2）
+        │              │
+        └──────┬───────┘
+               ▼
+       說明研究、簽同意書
+               │
+               ▼
+【入院 48–72 小時內、病情穩定時；透析組在透析後隔天】
+  1. 基本資料、病歷資料、檢驗值
+  2. CAM 譫妄篩檢（陽性者 SARC-F 由照顧者代答）
+  3. SARC-F 問卷（問入院前 2 週）＋ 小腿圍
+  4. 握力（非瘻管側，3 次取最大）
+  5. BIA（平躺 5 分鐘後測）
+  6. 五次起立；能走者加 6 公尺步速
+               │
+               ▼
+     依 AWGS 2019 判定：肌少症／嚴重肌少症／非肌少症
 ```
+
+每位病人測量時間約 15 分鐘，**一次完成，不需追蹤**。
 
 ## 9. 統計分析
 
@@ -157,58 +184,57 @@
 | 目的 | 方法 |
 |---|---|
 | 描述 | 平均值 ± 標準差、中位數（四分位距）、人數（%） |
-| 兩組比較 | 卡方檢定、獨立樣本 t 檢定、Mann-Whitney U |
-| 相關性（H1、H2） | 多變項邏輯斯迴歸 → 調整後勝算比（aOR）與 95% CI。模型預先設定 6 個參數：SARC-CalF 陽性、年齡、Charlson 共病指數、白蛋白、譫妄、入院診斷（感染 vs. 非感染）。住院天數不放入模型，因為它可能是功能下降的結果，而非原因。第 6.3 節其他變項只做描述統計 |
-| 預測準確度 | ROC 曲線、AUC、敏感度、特異度；與 SARC-F、小腿圍單獨比較（DeLong test） |
-| 敏感度分析 | 改用「BI 下降 ≥10 分」定義 HAD；排除住院死亡者 |
+| 兩組基本資料比較 | 卡方檢定、獨立樣本 t 檢定、Mann-Whitney U |
+| H1 盛行率比較 | 卡方檢定 |
+| **H2 獨立相關性** | 多變項邏輯斯迴歸 → aOR 與 95% CI。主模型 7 個參數：透析、年齡、性別、糖尿病、CCI（不含腎臟）、BMI、入院診斷（感染 vs 非感染） |
+| 次要模型 | 主模型 ＋ 白蛋白、CRP（看 aOR 變化多少，推估營養與發炎的中介角色） |
+| 目的 2.1 | 各組成與嚴重肌少症分別做卡方與邏輯斯迴歸 |
+| 目的 2.2 | 透析組內邏輯斯迴歸 |
+| 目的 2.3 | ROC 曲線、AUC、敏感度、特異度；SARC-CalF vs SARC-F vs 小腿圍（DeLong test），兩組分別報告 |
+| 敏感度分析 | (1) 排除水腫 ≥2+；(2) 排除譫妄者；(3) 校正入院前巴氏量表；(4) 用「可能肌少症」（握力或體能低）為結果 |
 
 統計顯著水準 p < 0.05，使用 SPSS 或 R。
 
 ## 10. 倫理考量
 
 - 送台中榮總人體研究倫理委員會（IRB）審查，**通過後才開始收案**。
-- 屬**最小風險研究**：只有問卷和皮尺測量，不影響原本治療。
+- 屬**最小風險研究**：問卷、皮尺、握力器、BIA 均為非侵入性，不影響原本治療。BIA 使用微弱電流，裝有心律調節器者排除。
+- 五次起立有跌倒風險：施測者站在病人旁保護，病人無法安全站立時不施測（記為「體能低」）。
 - 取得本人書面同意；意識或認知不足者由法定代理人同意。
 - 資料去識別化（以 `case_id` 取代姓名與病歷號），對照表另外上鎖保存。
+- 測得肌少症者，告知主治醫師，由團隊決定是否照會復健或營養師。
 
 ## 11. 預期效益（給長官看的重點）
 
-1. **臨床面**：建立「入院 3 分鐘篩檢 → 高風險者及早介入」的護理流程，例如早期下床活動計畫、及早照會復健、營養評估。
-2. **管理面**：HAD 會增加住院天數、照護人力與出院轉機構率，可作為病房品質指標。
-3. **研究面**：本研究可作為下一階段介入性研究（例如 SARC-CalF 陽性者執行早期活動方案）的基礎。
+1. **臨床面**：了解急診入院透析長者的肌少症負擔，作為病房「透析長者入院即評估肌力」流程的依據。
+2. **管理面**：若透析長者肌少症明顯較多，可作為爭取復健、營養人力與早期活動方案的數據。
+3. **研究面**：驗證 SARC-CalF 在住院透析長者是否可用；可作為下一階段介入研究的基礎。
 
 ## 12. 研究限制（先寫好，審查時加分）
 
+- **橫斷面設計，只能說相關，不能推論因果**。
 - 單一中心，推論到其他醫院時需保守。
-- 入院前 2 週的 BI 是回溯詢問，可能有回憶偏差；以「優先問主要照顧者、統一問法」減少偏差。
-- 透析病人體液變化大，小腿圍可能受水腫影響；以標準化測量時機及記錄水腫程度控制，並做敏感度分析。已有研究以 BMI 與水腫校正小腿圍（Noor et al., 2026），可作為敏感度分析的參考。
-- 本研究未使用影像或生物電阻等客觀肌肉量測量。未來可用腓腸肌超音波（Yan et al., 2026）驗證 SARC-CalF 的結果。
+- 急性住院會讓握力與體能暫時下降，可能高估兩組肌少症比例；但兩組都在同樣情境下測量，比較仍公平。
+- 透析病人體液變化大，BIA 與小腿圍受影響；統一在透析後隔天測量、記錄水腫並做敏感度分析。統合分析指出透析後以 BIA 測量的盛行率（33%）高於 DXA（22.5%）（Stockings et al., 2025）。
+- 非透析組可能包含輕中度 CKD；以 eGFR ≥30 排除第 4–5 期，並記錄 eGFR。
 
 ---
 
 ## 參考文獻
 
-Borges, S., Fortes, R. C., Ferreira Martins, T., Lopes Alves, M., Cipriano, G., & França Bernardelli Cipriano, G. (2024). Performance of SARC-F and SARC-CalF scores to predict risk of mortality in hemodialysis patients: A cohort study. *Scientific Reports, 14*(1), Article 23262. https://doi.org/10.1038/s41598-024-74412-6
+Chen, L.-K., Woo, J., Assantachai, P., et al. (2020). Asian Working Group for Sarcopenia: 2019 consensus update on sarcopenia diagnosis and treatment. *Journal of the American Medical Directors Association, 21*(3), 300–307.e2. https://doi.org/10.1016/j.jamda.2019.12.012
 
-Duarte, M. P., Pereira, M. S., Baião, V. M., Vieira, F. A., Silva, M. Z. C., Krug, R. R., Inda-Filho, A. J., Ferreira, A. P., Lima, R. M., Avesani, C. M., Nóbrega, O. T., Reboredo, M. M., & Ribeiro, H. S. (2023). Design and methodology of the SARCopenia trajectories and associations with adverse clinical outcomes in patients on HemoDialysis: The SARC-HD study. *BMC Nephrology, 24*(1), Article 239. https://doi.org/10.1186/s12882-023-03168-4
+Duarte, M. P., Almeida, L. S., Neri, S. G. R., Oliveira, J. S., et al. (2024). Prevalence of sarcopenia in patients with chronic kidney disease: A global systematic review and meta-analysis. *Journal of Cachexia, Sarcopenia and Muscle, 15*(2), 501–512. https://doi.org/10.1002/jcsm.13425
 
-Duarte, M. P., Ribeiro, H. S., Almeida, L. S., Baião, V. M., Inda-Filho, A., Avesani, C. M., Ferreira, A. P., & Lima, R. M. (2022). SARC-F and SARC-CalF are associated with sarcopenia traits in hemodialysis patients. *Nutrition in Clinical Practice, 37*(6), 1356–1365. https://doi.org/10.1002/ncp.10819
+Ishida, Y., Maeda, K., Nonogaki, T., Shimizu, A., et al. (2020). SARC-F as a screening tool for sarcopenia and possible sarcopenia proposed by AWGS 2019 in hospitalized older adults. *The Journal of Nutrition, Health & Aging, 24*(10), 1053–1060. https://doi.org/10.1007/s12603-020-1462-9
 
-Giacomino, K., Hilfiker, R., Beckwée, D., Taeymans, J., & Sattelmayer, K. M. (2023). Assessment tools and incidence of hospital-associated disability in older adults: A rapid systematic review. *PeerJ, 11*, Article e16036. https://doi.org/10.7717/peerj.16036
+Shu, X., Lin, T., Wang, H., Zhao, Y., et al. (2022). Diagnosis, prevalence, and mortality of sarcopenia in dialysis patients: A systematic review and meta-analysis. *Journal of Cachexia, Sarcopenia and Muscle, 13*(1), 145–158. https://doi.org/10.1002/jcsm.12890
 
-Kakita, D., Matsuzawa, R., Yamamoto, S., Suzuki, Y., Harada, M., Imamura, K., Yoshikoshi, S., Imai, H., Osada, S., Shimokado, K., Matsunaga, A., & Tamaki, A. (2022). Simplified discriminant parameters for sarcopenia among patients undergoing haemodialysis. *Journal of Cachexia, Sarcopenia and Muscle, 13*(6), 2898–2907. https://doi.org/10.1002/jcsm.13078
+Stockings, J., Heaney, S., Chu, G., Choi, P., et al. (2025). Prevalence and risk factors of sarcopenia in people receiving dialysis: A systematic review and meta-analysis. *Seminars in Dialysis, 38*(4), 237–249. https://doi.org/10.1111/sdi.70000
 
-Lin, Y.-L., Wang, C.-H., Tsai, J.-P., Chen, C.-T., Chen, Y.-H., Hung, S.-C., & Hsu, B.-G. (2022). A comparison of SARC-F, calf circumference, and their combination for sarcopenia screening among patients undergoing peritoneal dialysis. *Nutrients, 14*(5), Article 923. https://doi.org/10.3390/nu14050923
+Wathanavasin, W., Banjongjit, A., Avihingsanon, Y., Praditpornsilpa, K., et al. (2022). Prevalence of sarcopenia and its impact on cardiovascular events and mortality among dialysis patients: A systematic review and meta-analysis. *Nutrients, 14*(19), 4077. https://doi.org/10.3390/nu14194077
 
-Loyd, C., Markland, A. D., Zhang, Y., Fowler, M., Harper, S., Wright, N. C., Carter, C. S., Buford, T. W., Smith, C. H., Kennedy, R., & Brown, C. J. (2020). Prevalence of hospital-associated disability in older adults: A meta-analysis. *Journal of the American Medical Directors Association, 21*(4), 455–461.e5. https://doi.org/10.1016/j.jamda.2019.09.015
+Weng, S.-E., Huang, Y.-W., Tseng, Y.-C., Peng, H.-R., et al. (2025). The evolving landscape of sarcopenia in Asia: A systematic review and meta-analysis following the 2019 AWGS diagnostic criteria. *Archives of Gerontology and Geriatrics, 128*, 105596. https://doi.org/10.1016/j.archger.2024.105596
 
-Noor, H., Ganesan, S., Cantarutti, F. M., Alharbi, A., Helal, I., Reid, J., & Slee, A. (2026). Prevalence and overlap of malnutrition, sarcopenia and related nutritional syndromes in a large haemodialysis population. *Journal of Cachexia, Sarcopenia and Muscle, 17*(5), Article e70386. https://doi.org/10.1002/jcsm.70386
-
-Tu, X., Lin, T., Huang, L., Tang, T., Xie, D., Gao, L., Jiang, T., & Yue, J. (2024). The diagnostic performance of Cr/CysC for sarcopenia and its predictive value on clinical outcomes in hospitalized older patients: A prospective cohort study. *European Geriatric Medicine, 15*(2), 579–588. https://doi.org/10.1007/s41999-024-00948-5
-
-Valenzuela, P. L., Morales, J. S., Castillo-García, A., Mayordomo-Cava, J., García-Hermoso, A., Izquierdo, M., Serra-Rexach, J. A., & Lucia, A. (2020). Effects of exercise interventions on the functional status of acutely hospitalised older adults: A systematic review and meta-analysis. *Ageing Research Reviews, 61*, Article 101076. https://doi.org/10.1016/j.arr.2020.101076
-
-Yan, M., An, W., Zhou, L., Shan, W., Zhang, X., Du, A., Zhang, Z., & Wang, L. (2026). Diagnostic performance of ultrasonographic medial gastrocnemius muscle thickness for sarcopenia in patients on maintenance hemodialysis. *Frontiers in Medicine, 13*, Article 1926926. https://doi.org/10.3389/fmed.2026.1926926
-
-> 以上書目資料取自 PubMed。送審前請逐篇對照期刊原文，確認作者姓名拼法與頁碼。
-> 待補（尚未查證，不列入清單）：台灣腎病年報、SARC-CalF 原始發表（Barbosa-Silva et al., 2016）、AWGS 2019 共識（Chen et al., 2020）、巴氏量表中文版信效度。
+> 上述作者「et al.」的完整作者名單請用 Zotero 匯入 `05_literature/sarcopenia-tools.bib` 後產生；工具相關文獻（SARC-CalF、握力、BIA、五次起立）見 `05_literature/sarcopenia-tools-comparison.md`。
+> 待補（尚未查證）：台灣腎病年報。

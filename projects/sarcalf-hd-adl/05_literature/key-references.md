@@ -1,5 +1,7 @@
 # 關鍵文獻（2026-11-03 PubMed 檢索）
 
+> **v0.2 註記（2026-11-28）**：研究主要結果已由住院相關失能改為肌少症（透析 vs 非透析）。下方「住院相關失能」段落保留作背景參考；新增的盛行率文獻（Stockings 2025、Shu 2022、Wathanavasin 2022、Duarte 2024、Ishida 2020、Weng 2025）見計畫書參考文獻與 `sarcopenia-tools.bib`。
+
 檢索式：`SARC-CalF AND (hemodialysis OR dialysis OR "kidney failure" OR "chronic kidney disease")` → **共 10 筆，沒有任何一篇探討住院期間功能下降**（研究缺口）。
 
 | # | 文獻 | 重點 | 寫在計畫書哪裡 |
@@ -24,8 +26,13 @@
 ## 還需要補的文獻（請用 PubMed 或 CINAHL 查）
 
 - [ ] SARC-CalF 原始發表：Barbosa-Silva TG, et al. *J Am Med Dir Assoc* 2016
-- [ ] AWGS 2019 共識：Chen LK, et al. *J Am Med Dir Assoc* 2020
+- [x] AWGS 2019 共識：Chen LK, et al. *J Am Med Dir Assoc* 2020（已補，見 `sarcopenia-tools-comparison.md`）
 - [x] 住院相關失能的發生率：已補 Loyd 2020、Giacomino 2023
 - [ ] 住院相關失能的定義：Covinsky KE, et al. *JAMA* 2011
 - [ ] 巴氏量表中文版信效度
 - [ ] 台灣透析年報（台灣腎臟醫學會）：高齡透析人口數據
+
+
+## 其他肌少症工具
+
+SARC-CalF 以外的篩檢與檢測工具（握力、小腿圍、Ishii、MSRA、SPPB、步速、五次起立、BIA、DXA）信效度比較，見 [`sarcopenia-tools-comparison.md`](sarcopenia-tools-comparison.md)。
